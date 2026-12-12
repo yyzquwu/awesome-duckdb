@@ -1,3 +1,7 @@
+> **My fork of [Awesome DuckDB](https://github.com/davidgasquez/awesome-duckdb)**
+>
+> I maintain [sqlwhy](https://github.com/yyzquwu/sqlwhy), a DuckDB CLI that shows which join or filter dropped an order or duplicated its rows. I [proposed adding it to Data Quality & Governance](https://github.com/davidgasquez/awesome-duckdb/pull/442).
+
 <!--lint disable awesome-git-repo-age-->
 # Awesome DuckDB [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) <!-- omit in toc -->
 
